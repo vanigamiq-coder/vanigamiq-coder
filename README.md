@@ -6,12 +6,12 @@ Built by [InnoSynth](https://innosynth.org) (DPIIT-recognized AI startup, Tirupp
 
 ## What it automates
 
-- **19 named AI agents** for intake, RFQ packaging, spec reading, vendor finding, quote reading, bid evaluation, negotiation, PO writing/dispatch, expediting, delay-risk watch, reporting, scorecards and policy checking.
-- **Autonomous negotiation inside a numeric mandate** (target, walk-away, max rounds) — every message logged, subject to internal approval and PO.
-- **ERP integration with UI-only mapping** (MS SQL, SAP S/4HANA / OData / HANA / PostgreSQL / MySQL / Oracle, REST, CSV/Excel) — no code changes.
-- **Auditable sourcing** — three-quote rule, sealed bids, waiver register, hash-chained tamper-evident audit log.
-- **Dual-channel vendor communication** (portal + email, threaded, EN/HI/TA) with single-use one-click links.
-- **Mandatory human checkpoints** — award, waiver, above-budget and sealed-bid opening can never be automated.
+- 19 named AI agents for intake, RFQ packaging, spec reading, vendor finding, quote reading, bid evaluation, negotiation, PO writing/dispatch, expediting, delay-risk watch, reporting, scorecards and policy checking.
+- Autonomous negotiation inside a numeric mandate (target, walk-away, max rounds); every message logged and subject to internal approval and PO.
+- ERP integration with UI-only mapping (MS SQL, SAP S/4HANA / OData / HANA / PostgreSQL / MySQL / Oracle, REST, CSV/Excel); no code changes.
+- Auditable sourcing: three-quote rule, sealed bids, waiver register, hash-chained tamper-evident audit log.
+- Dual-channel vendor communication (portal + email, threaded, EN/HI/TA) with single-use one-click links.
+- Mandatory human checkpoints: award, waiver, above-budget and sealed-bid opening can never be automated.
 
 ## Links
 
@@ -23,4 +23,4 @@ Built by [InnoSynth](https://innosynth.org) (DPIIT-recognized AI startup, Tirupp
 
 ---
 
-_Honest status: pre-production. The demo ERP, people and vendors are fictional; there are no production customers or measured savings yet. Figures in the docs are demo/illustrative._
+Honest status: pre-production. The demo ERP, people and vendors are fictional; there are no production customers or measured savings yet. Figures in the docs are demo/illustrative.
